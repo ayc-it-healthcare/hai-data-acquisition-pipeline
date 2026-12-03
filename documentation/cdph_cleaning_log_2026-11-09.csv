@@ -1,0 +1,10 @@
+rule,column,rows_changed
+trim and collapse whitespace; non-breaking space to space,FACNAME,23
+trim and collapse whitespace; non-breaking space to space,BUSINESS_NAME,23
+trim and collapse whitespace; non-breaking space to space,FACADMIN,100
+trim and collapse whitespace; non-breaking space to space,ADDRESS,5
+flag (no change to values),zip_outside_ca_range,3
+flag (no change to values),fips_not_california,1
+flag (no change to values),coordinates_missing_or_zero,0
+flag (no change to values),coordinates_outside_rough_ca_box,0
+flag (no change to values),parent_link_unmatched,2

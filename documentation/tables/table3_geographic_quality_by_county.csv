@@ -1,0 +1,4 @@
+COUNTY_NAME,rows,distinct_coordinate_pairs,rows_sharing_a_coordinate_pair,zip9_blank,geo_flagged,unmatched_parent_links
+LOS ANGELES,6468,4458,2936,677,0,1
+ORANGE,930,824,180,110,0,0
+RIVERSIDE,599,556,82,83,0,0
